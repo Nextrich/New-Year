@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b24">
+<title>Письмо Деду Морозу — Никита</title>
+<style>
+:root{--forest:#102b24;--forest2:#194337;--cream:#fbf7ec;--paper:#fffdf7;--gold:#c69b50;--gold2:#e8d5a9;--ink:#24352e;--muted:#758078;--red:#a9473d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;padding:30px 16px 54px;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#285b49 0%,var(--forest) 70%);overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.flake{position:absolute;top:-25px;color:#fff;opacity:.65;text-shadow:0 0 10px #fff;animation:fall linear infinite}@keyframes fall{to{transform:translate3d(24px,110vh,0) rotate(360deg)}}
+.sheet{position:relative;z-index:1;max-width:850px;margin:auto;background:var(--paper);border:1px solid #e8ddc4;border-radius:20px;overflow:hidden;box-shadow:0 28px 90px #06181299}
+.hero{position:relative;text-align:center;padding:56px 24px 48px;background:linear-gradient(145deg,#f8f0dc,#fffdf7 72%);border-bottom:1px solid #e8ddc4}
+.hero:before,.hero:after{content:'✦';position:absolute;color:var(--gold);font-size:28px;opacity:.75}.hero:before{left:9%;top:24%}.hero:after{right:9%;bottom:22%}
+.kicker{font:700 10px/1.5 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--red)}
+h1{font-size:clamp(39px,8vw,66px);font-weight:normal;line-height:.98;color:var(--forest);margin:19px 0 13px}.subtitle{font-size:17px;font-style:italic;color:#788078}.seal{display:inline-flex;align-items:center;justify-content:center;width:66px;height:66px;border:1px solid var(--gold);border-radius:50%;margin-top:26px;color:var(--red);font-size:25px;box-shadow:inset 0 0 0 4px #fbf7ec,inset 0 0 0 5px #d9c18d}
+.content{padding:38px clamp(20px,5.5vw,58px) 50px}.greeting{font-size:23px;color:var(--forest);margin:0 0 15px}p{font-size:17px;line-height:1.75;color:#435148;margin:12px 0}.request{margin:24px 0 34px;padding:17px 20px;border-left:3px solid var(--gold);background:#f6f0e2;border-radius:0 12px 12px 0;font-size:15px;line-height:1.65;color:#59645b}
+.section-head{display:flex;align-items:center;gap:12px;margin:39px 0 15px}.number{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:#f7e9c8;font:14px Arial,sans-serif}.section-label{font:700 10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}h2{font-size:29px;font-weight:normal;color:var(--forest);margin:3px 0 0}
+.wish{position:relative;margin:15px 0 24px;padding:25px 26px 24px;border:1px solid #e8dfcb;border-radius:16px;background:linear-gradient(135deg,#fffefa,#f8f5eb);box-shadow:0 8px 24px #1a33200b;overflow:hidden}.wish:after{content:'';position:absolute;right:-42px;top:-50px;width:160px;height:160px;border:1px solid #e6d9bb;border-radius:50%;box-shadow:0 0 0 15px #e6d9bb22,0 0 0 31px #e6d9bb16;pointer-events:none}
+.wish-top{display:flex;align-items:center;gap:16px;position:relative;z-index:1}.symbol{flex:none;width:62px;height:62px;display:grid;place-items:center;border-radius:15px;background:#eaf0e8;color:var(--forest);font-size:30px}.wish h3{margin:0 0 5px;font-size:22px;font-weight:normal;color:var(--forest)}.hint{font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.wish p{font-size:16px;margin:18px 0 0;max-width:620px}.spec{display:inline-block;margin-top:13px;padding:7px 10px;border-radius:6px;background:#f0eadb;color:#665a43;font:12px Arial,sans-serif;letter-spacing:.02em}
+.product-link{position:relative;z-index:1;display:inline-flex;align-items:center;gap:9px;margin-top:18px;padding:12px 17px;border-radius:8px;background:var(--forest);color:#fffdf5;text-decoration:none;font:700 13px Arial,sans-serif;transition:transform .2s,background .2s}.product-link:hover{background:#23634c;transform:translateY(-2px)}.product-link span{font-size:17px}
+.afterword{margin-top:34px;padding-top:24px;border-top:1px solid #e8dfcb}.signature{text-align:right;margin:35px 0 0;color:#6b756d;font-style:italic;font-size:16px}.signature strong{display:block;color:var(--forest);font-size:38px;font-weight:normal;margin-top:6px}.signature strong:after{content:' ✦';font-size:20px;color:var(--gold)}
+.footer{text-align:center;padding:17px;background:#f6f0e2;color:#8a8b7c;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+@media(max-width:560px){body{padding:10px 8px 28px}.hero{padding:43px 16px 35px}.content{padding:27px 18px 38px}.wish{padding:20px 17px}.wish-top{gap:12px}.symbol{width:52px;height:52px;font-size:25px}h2{font-size:25px}.wish h3{font-size:20px}p{font-size:16px}.hero:before{left:5%}.hero:after{right:5%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<main class="sheet">
+<header class="hero">
+  <div class="kicker">Новогоднее послание · 2026</div>
+  <h1>Дорогой<br>Дедушка Мороз!</h1>
+  <div class="subtitle">В этом году я решил немного упростить тебе задачу…</div>
+  <div class="seal" aria-hidden="true">❄</div>
+</header>
+<section class="content">
+  <p class="greeting">Здравствуй, Дедушка Мороз!</p>
+  <p>В этом году я постарался вести себя хорошо (ну, по крайней мере, большую часть времени). Поэтому вместо загадочного «хочу что-нибудь интересное» я подготовил небольшой список полезных подарков.</p>
+  <p>Буду рад любому из них — совсем не обязательно покупать всё. Главное, чтобы подарок был выбран с душой!</p>
+ 
+  <div class="section-head"><div class="number">01</div><div><div class="section-label">Для хранения проектов и файлов</div><h2>Внешний SSD</h2></div></div>
+  <article class="wish">
+    <div class="wish-top"><div class="symbol" aria-hidden="true">▣</div><div><div class="hint">Пожелание № 1</div><h3>Хороший внешний SSD на 1–2 ТБ</h3></div></div>
+    <p>Хотелось бы качественный и надёжный внешний SSD объёмом от 1 до 2 ТБ. Конкретную модель можно выбрать самостоятельно — главное, чтобы накопитель был от ПРОВЕРЕННОГО производителя.</p>
+    <div class="spec">Объём: 1–2 ТБ · Внешний · SSD</div>
+  </article>
+
+  <div class="section-head"><div class="number">02</div><div><div class="section-label">Для общения, записи и проектов</div><h2>Микрофон Fifine</h2></div></div>
+  <article class="wish">
+    <div class="wish-top"><div class="symbol" aria-hidden="true">♬</div><div><div class="hint">Пожелание № 2</div><h3>Fifine AM8T</h3></div></div>
+    <p>Недорогой, но качественный микрофон. Присмотрелся к Fifine — у них хорошее соотношение цены и качества. Особенно здорово, что AM8T продаётся комплектом с пантографом (кронштейном), а динамическая конструкция помогает меньше ловить посторонние звуки.</p>
+    <div class="spec">Динамический · USB / XLR · Комплект с пантографом</div><br>
+    <a class="product-link" href="https://www.dns-shop.ru/product/000d6d71249dd582/mikrofon-fifine-am8t-cernyj/" target="_blank" rel="noopener noreferrer">Посмотреть микрофон в DNS <span>↗</span></a>
+  </article>
+
+  <div class="afterword">
+    <p>Спасибо, что дочитал моё письмо до конца! Надеюсь, теперь выбирать подарки стало чуточку проще. Обещаю бережно обращаться с подарком и радоваться ему не только в день Нового года.</p>
+  </div>
+  <div class="signature">С уважением и новогодним настроением,<strong>Никита</strong></div>
+</section>
+<footer class="footer">Сделано с новогодним настроением</footer>
+</main>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<34;i++){const f=document.createElement('span');f.className='flake';f.textContent=['❄','✦','·'][i%3];f.style.left=(Math.random()*100)+'%';f.style.animationDuration=(9+Math.random()*13)+'s';f.style.animationDelay=(-Math.random()*20)+'s';f.style.fontSize=(9+Math.random()*14)+'px';snow.appendChild(f)}
+</script>
+</body>
+</html>
